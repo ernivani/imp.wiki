@@ -4,7 +4,7 @@ Welcome to the Imp Programming Language! This guide will help you get started wi
 
 ## Installation
 
-1. Clone the Imp repository: `git clone [repository-url]`.
+1. Clone the repo: `git clone https://github.com/ernivani/imp.git`
 2. Navigate to the Imp directory: `cd imp`.
 3. Compile the source code: `make all`.
 4. (Optional) Install Imp system-wide: `sudo make install`.
